@@ -13,7 +13,10 @@ This repository demonstrates a complete **end-to-end machine learning pipeline**
 This setup ensures reproducibility, traceability, and collaboration for ML workflows — especially important in data-centric projects.
 
 ## 🔗 **DAGsHub Project:**  
-https://dagshub.com/shivammitra11/machinelearningpipeline  
+https://dagshub.com/shivammitra11/machinelearningpipeline 
+
+## Data Pipeline
+
 <img width="1818" height="844" alt="Screenshot 2025-12-30 212024" src="https://github.com/user-attachments/assets/f61a2872-8cf1-4f61-b8be-02263d7b88ce" />
 
 ## 🧠 Features
