@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ASUS/OneDrive/Desktop/ML pipeline/machinelearningpipeline/dagshub.com/0/models/m-e4697fc1c89041d588a3df683edc43c5/artifacts
+creation_timestamp: 1767093962165
+experiment_id: '0'
+last_updated_timestamp: 1767093967776
+model_id: m-e4697fc1c89041d588a3df683edc43c5
+model_type: null
+name: model
+source_run_id: e0f7bc0229ce4d0eb51ff16f5fc62e57
+status: 2
+status_message: null
