@@ -12,7 +12,8 @@ This repository demonstrates a complete **end-to-end machine learning pipeline**
 
 This setup ensures reproducibility, traceability, and collaboration for ML workflows — especially important in data-centric projects. :contentReference[oaicite:0]{index=0}
 
----
+## 🔗 **DAGsHub Project:**  
+https://dagshub.com/shivammitra11/machinelearningpipeline  
 
 ## 🧠 Features
 
@@ -23,10 +24,9 @@ This setup ensures reproducibility, traceability, and collaboration for ML workf
 ✔ Reproducible pipelines with dependency tracking  
 ✔ Easy setup & extensible for new models
 
----
 
 ## 📂 Repository Structure
-
+```
 ├── data/ # Dataset (tracked by DVC)
 ├── src/ # Source code (data processing, training, evaluation)
 ├── models/ # Saved models (DVC-tracked)
@@ -36,8 +36,7 @@ This setup ensures reproducibility, traceability, and collaboration for ML workf
 ├── README.md # Project documentation
 ├── requirements.txt # Python dependencies
 └── .gitignore # Ignored files
-
----
+```
 
 ## 🔧 Prerequisites
 
@@ -51,58 +50,66 @@ Make sure the following are installed:
 
 You can install dependencies with:
 ```pip install -r requirements.txt```
+
 ## 📌 Getting Started
-1. Clone repository
-git clone https://github.com/ShivamMitra/End-To-End-ML-Project-Using-Git-DVC-MLFLOW-DAGSHUB.git
-cd End-To-End-ML-Project-Using-Git-DVC-MLFLOW-DAGSHUB
-2. Initialize DVC & configure remote storage
-dvc init
-dvc remote add -d dagshub s3://dagshub/<your-dagshub-remote>
-dvc push
+1. Clone repository:
+  ```bash
+  git clone https://github.com/ShivamMitra/End-To-End-ML-Project-Using-Git-DVC-MLFLOW-DAGSHUB.git
+  cd End-To-End-ML-Project-Using-Git-DVC-MLFLOW-DAGSHUB
+  ```
+2. Initialize DVC & configure remote storage:
+  ```bash
+  dvc init
+  dvc remote add -d dagshub s3://dagshub/<your-dagshub-remote>
+  dvc push
+  ```
 Tip: Configure DAGsHub as both a Git and DVC remote for seamless tracking. 
 
-DagsHub
 
-📊 Using MLflow for Experiment Tracking
+## 📊 Using MLflow for Experiment Tracking
 Run experiments:
-mlflow run .
+  ```
+  mlflow run .
+  ```
 Or start the MLflow UI to visualize runs:
-
-mlflow ui
+  ```
+  mlflow ui
+  ```
 Then connect the UI to your DAGsHub MLflow tracking server:
-
-export MLFLOW_TRACKING_URI=https://dagshub.com/<username>/<repo>.mlflow
-mlflow ui
+  ```
+  export MLFLOW_TRACKING_URI=https://dagshub.com/<username>/<repo>.mlflow
+  mlflow ui
+  ```
 This enables experiment metrics, parameters & artifacts to be visualized directly in DAGsHub. 
-Medium
+
 
 ## 📈 DVC Pipeline
 To execute the entire pipeline:
-
-dvc repro
+  ```
+  dvc repro
+  ```
 This will:
 
-Process raw data
-
-Train model
-
-Evaluate & log metrics
-
-Save & version artifacts
+- Process raw data
+- Train model
+- Evaluate & log metrics
+- Save & version artifacts
 
 Only changed stages are re-run, making experiments efficient. 
 Medium
 
 ## 🧪 Reproduce Results
 Complete reproducibility is possible by syncing:
-git pull
-dvc pull
+  ```
+  git pull
+  dvc pull
+  ```
 This ensures you have the exact code, data, and model artifacts required to reproduce experiments.
 
 ## 🗂 Workflow Summary
 - Component	Purpose
 - Git	Code versioning
--  DVC	Data & model versioning
+- DVC	Data & model versioning
 - MLflow	Track experiments
 - DAGsHub	Collaborative ML platform
 
