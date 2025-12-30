@@ -10,7 +10,7 @@ This repository demonstrates a complete **end-to-end machine learning pipeline**
 - **MLflow** for experiment tracking  
 - **DAGsHub** as a collaborative platform to manage code, data, metrics, models, and experiments  
 
-This setup ensures reproducibility, traceability, and collaboration for ML workflows — especially important in data-centric projects. :contentReference[oaicite:0]{index=0}
+This setup ensures reproducibility, traceability, and collaboration for ML workflows — especially important in data-centric projects.
 
 ## 🔗 **DAGsHub Project:**  
 https://dagshub.com/shivammitra11/machinelearningpipeline  
